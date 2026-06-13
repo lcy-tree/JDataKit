@@ -1,0 +1,23 @@
+# Maven
+target/
+
+# Native libraries
+lib/*.dll
+lib/*.so
+lib/*.dylib
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# JVM crash logs
+hs_err_pid*.log
+
+# Test output images
+test_*.png
+demo_*.png
+
+# OS files
+.DS_Store
+Thumbs.db
